@@ -10,7 +10,9 @@ Deploy server has 2 running modes: standalone and central-controlled, the later 
 ### Central-controlled
 To bind deploy server with required central, later provides URL which must be passed as command-line argument on launch.
 ### Standalone
-To run deploy server as standalone application, it must be launched with standalone mode command-line argument, information about git repo to deploy from (url, branch, credentials or ssh key if required) either via command-line interface or config.
+To run deploy server as standalone application, it must be launched with standalone mode command-line argument or config entry, information about git repo to deploy from (url, branch, credentials or ssh key if required) either via command-line interface or config.
+### Config and command-line args
+.config.json is default config file name.All the key names are same as for command-line arguments.Command-line arguments override config entries.Info about local deploys (only for centered mode) is stored in .deploys.json
 ## Deploy process
 ### Repository requirements
 Deploy server uses _.deploy.json_**(?)** file, where information about project's language, optional dependency installation, build,test,run commands and variables is provided.There are default commands for supported languages, for unsupported it's possible to write your own commands.
