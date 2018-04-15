@@ -31,3 +31,15 @@ Deploy server connects to central using metarhia-jstp RPC.The communication is t
 Deploy server uses jstp's login authorization for central server connection.If connection is impossible because of auth error, deploy server panics.
 ### Connection loss
 When connection is lost, jstp automatically **(?)** reestablishes it so deploy server can always be online.
+## Config
+.config.json.Fields:
+* path - for standalone only - path to supervised deploy
+* time - for standalone only - time interval (in minutes) to check remote repo for updates
+* mode - standalone or centered
+* jstpUrl - for centered only - jstp url for central server connection
+## Deploy config
+Must be named .deploy.json and located in repo's root.Fields:
+* language - projects language.Used to load default language config, overridden by deploy config
+* build - build command.Must return 0 exit code on success
+* test - test command
+* start - start command
