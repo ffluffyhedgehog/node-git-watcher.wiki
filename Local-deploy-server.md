@@ -26,7 +26,7 @@ Each deploy stage is loggged, including stage name, command, required time and c
 ### Application logs
 Deploy server can pipe applications' stdout and stderr to files and\or central-server over RPC.
 ## RPC
-Deploy server connects to central using metarhia-jstp RPC.The communication is two-way, so central server can initiate deploy, change configuration and retrieve status on it's will, and can also retrieve events from deploy server for real-time status notification.
+Deploy server connects to central using [metarhia-jstp](https://github.com/metarhia/jstp) RPC. The communication is two-way, so central server can initiate deploy, change configuration and retrieve status on it's will, and can also retrieve events from deploy server for real-time status notification.
 ### Authorization
 Deploy server uses jstp's login authorization for central server connection.If connection is impossible because of auth error, deploy server panics.
 ### Connection loss
